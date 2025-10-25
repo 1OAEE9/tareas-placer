@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tareas & Placeres</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <header>
+    <h1 id="section-title">DISFRUTA DE TUS PLACERES</h1>
+  </header>
+
+  <main id="content">
+    <!-- Home -->
+    <section id="home" class="screen active">
+      <p id="home-text"></p>
+    </section>
+
+    <!-- Tareas -->
+    <section id="tareas" class="screen">
+      <button class="btn" id="btn-registrar-tarea">Registrar tarea</button>
+      <button class="btn" id="btn-tomar-tarea">Tomar tarea</button>
+    </section>
+
+    <!-- Recompensas -->
+    <section id="recompensas" class="screen">
+      <button class="btn" id="btn-registrar-recompensa">Registrar recompensa</button>
+      <button class="btn" id="btn-tomar-recompensa">Tomar recompensa</button>
+    </section>
+
+    <!-- Perfil -->
+    <section id="perfil" class="screen">
+      <div class="info-card">
+        <p>Total tareas: <span id="total-tareas">0</span> min</p>
+        <p>Total recompensas: <span id="total-recompensas">0</span> min</p>
+        <p>Promedio diario tareas: <span id="promedio-tareas">0</span> min</p>
+        <p>Promedio diario recompensas: <span id="promedio-recompensas">0</span> min</p>
+      </div>
+
+      <div class="buttons-perfil">
+        <button class="btn" id="btn-agregar-tarea">Añadir tarea</button>
+        <button class="btn" id="btn-agregar-recompensa">Añadir recompensa</button>
+        <button class="btn" id="btn-relaciones">Relación tarea/recompensa</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-target="home">🏠</button>
+    <button class="nav-btn" data-target="tareas">🧰</button>
+    <button class="nav-btn" data-target="recompensas">🎁</button>
+    <button class="nav-btn" data-target="perfil">👤</button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
